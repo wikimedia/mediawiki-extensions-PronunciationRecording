@@ -1,0 +1,24 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"pronunciationrecording": "تلفظ ریکارڈنگ آلہ",
+	"pronunciationrecording-desc": "[[Special:PronunciationRecording|تلفظ ریکارڈنگ آلہ]] شامل کریندے",
+	"pronunciationrecording-title": "تلفظ ریکارڈنگ آلہ",
+	"pronunciationrecording-toolbar-record-label": "ریکارڈ کرو",
+	"pronunciationrecording-toolbar-stop-label": "روکو",
+	"pronunciationrecording-toolbar-clear-label": "صاف کرو",
+	"pronunciationrecording-toolbar-upload-label": "چاڑھو",
+	"pronunciationrecording-webaudio-not-supported": "ایں براؤزر کیتے WebAudio API دی سہولت کائنی۔",
+	"pronunciationrecording-specialpage-error-nologin": "تلفظ ریکارڈ کرݨ اتے چاڑھݨ کیتے تہاکوں [$1 لاگ ان] تھیوݨا پوندا ہے۔",
+	"pronunciationrecording-upload-publish-succeeded": "ریکارڈنگ چاڑھی ڳئی:",
+	"pronunciationrecording-upload-publish-failed": "ریکارڈنگ چاڑھی کائنی ڳئی۔",
+	"pronunciationrecording-information-label": "معلومات",
+	"pronunciationrecording-information-word-label": "لفظ:",
+	"pronunciationrecording-information-language-label": "زبان:",
+	"pronunciationrecording-mic-access-notify": "\"Allow\" تے کلک کرو تاں جو براؤزر تہاݙے مائیکروفون تک رسائی حاصل کر سڳے۔",
+	"pronunciationrecording-recording-notify": "ریکارڈنگ تھیندی پئی ہے...",
+	"pronunciationrecording-information-license-prompt": "PronunciationRecording ورت تے اتے {{int:pronunciationrecording-toolbar-upload-label}} دبا تے، {{GENDER:$1|تساں}} ایں ریکارڈنگ کوں {{int:pronunciationrecording-license-title}} ہیٹھ لائسنس کرݨ تے راضی تھیندو۔"
+}
